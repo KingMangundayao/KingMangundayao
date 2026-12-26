@@ -6,6 +6,9 @@
 </div>
 <h1 align="center">Hi there, I'm King Alfonze Mangundayao👋</h1>
 
+<!-- 
+
+
 <div align="center">
   <img height="180" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbm5iNXR3aHFtb2phNnRrbTZkcmJqOThuNnhmeHh3bm1uODhqdXR5ZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/eaq9KLdCRaIerLnPjW/giphy.gif" alt="Coding GIF" />
   <img 
@@ -38,13 +41,13 @@
 ![Aseprite](https://img.shields.io/badge/Aseprite-FFFFFF?style=for-the-badge&logo=Aseprite&logoColor=%237D929E)
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
 
-</div>
+</div> -->
 
 # 📊 GitHub Stats:
 
 <div align="center">
 
-<img src="https://github-readme-stats.shion.dev/api?username=KingMangundayao&theme=dark&hide_border=false&include_all_commits=false&count_private=false" />
+<!-- <img src="https://github-readme-stats.shion.dev/api?username=KingMangundayao&theme=dark&hide_border=false&include_all_commits=false&count_private=false" /> -->
 
 <br/>
 
@@ -52,7 +55,7 @@
 
 <br/>
 
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=KingMangundayao&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" />
+<!-- <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=KingMangundayao&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" /> -->
 
 </div>
 
